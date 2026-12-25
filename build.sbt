@@ -95,8 +95,8 @@ lazy val metricsPekko = project
     name := "metrics4-pekko",
     description := "metrics-scala for pekko 2 and Scala " + CrossVersion.binaryScalaVersion(scalaVersion.value),
     libraryDependencies ++= Seq(
-      "org.apache.pekko" %% "pekko-actor" % "2.0.0",
-      "org.apache.pekko" %% "pekko-testkit" % "2.0.0" % Test
+      "org.apache.pekko" %% "pekko-actor" % "2.1.0",
+      "org.apache.pekko" %% "pekko-testkit" % "2.1.0" % Test
     ),
     sourceDirectory := baseDirectory.value.getParentFile / "metrics-pekko" / "src",
     mimaPreviousArtifacts := Set("nl.grons" %% "metrics4-pekko" % "2.0.0")
